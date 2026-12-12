@@ -59,6 +59,33 @@ if ("IntersectionObserver" in window) {
     { threshold: 0.15 }
   );
   plansObserver.observe(document.querySelector("#planes"));
+
+  const heroObserver = new IntersectionObserver(
+    ([entry]) => {
+      entry.target.classList.toggle("is-active", entry.isIntersecting);
+    },
+    { threshold: 0 }
+  );
+  heroObserver.observe(document.querySelector(".hero"));
+
+  let heroIntroSeen = false;
+  const heroIntroObserver = new IntersectionObserver(
+    ([entry]) => {
+      if (!entry.isIntersecting) return;
+      if (heroIntroSeen) {
+        for (const animation of document.querySelector(".hero").getAnimations({ subtree: true })) {
+          if (animation.animationName && animation.effect.getTiming().iterations !== Infinity) {
+            const paused = animation.playState === "paused";
+            animation.currentTime = 0;
+            if (!paused) animation.play();
+          }
+        }
+      }
+      heroIntroSeen = true;
+    },
+    { rootMargin: "-10% 0px -10% 0px", threshold: 0.15 }
+  );
+  heroIntroObserver.observe(document.querySelector(".hero > div"));
 }
 
 document.addEventListener("visibilitychange", () => {
