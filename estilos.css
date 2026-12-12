@@ -148,7 +148,7 @@ h1 em, h2 em { color: var(--olive); font-family: var(--serif); font-weight: 500;
 .offer .free-price { margin-top: .6rem; color: var(--ink); font: 2.15rem var(--serif); }
 .offer { border: 1px solid var(--rule); }
 @keyframes scan-product { 0%, 100% { top: 8%; opacity: .5; } 50% { top: 90%; opacity: 1; } }
-@keyframes float-detail { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-.4rem); } }
+@keyframes float-detail { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-.55rem); } }
 @keyframes save-recipe { 0%, 65%, 100% { transform: scale(1); } 75% { transform: scale(1.2); } 85% { transform: scale(.95); } }
 @keyframes schedule-day { 0%, 15% { background: var(--sage); color: var(--ink); transform: translateY(0); } 25%, 70% { background: var(--button-bg); color: var(--button-text); transform: translateY(-.15rem); } 85%, 100% { background: var(--sage); color: var(--ink); transform: translateY(0); } }
 @keyframes reading-product { 0% { opacity: 0; translate: 0 .5rem; } 12%, 75% { opacity: 1; translate: 0 0; } 100% { opacity: 0; } }
@@ -156,30 +156,30 @@ h1 em, h2 em { color: var(--olive); font-family: var(--serif); font-weight: 500;
 @keyframes settle-photo { from { transform: scale(.97); } to { transform: scale(1); } }
 @keyframes measure-body { from { scale: .05 1; } to { scale: 1 1; } }
 @keyframes motion-copy {
-  from { opacity: 0; translate: 0 1.15rem; }
+  from { opacity: 0; translate: 0 var(--copy-entry-distance, 1.8rem); }
   to { opacity: 1; translate: 0 0; }
 }
 @keyframes motion-scene {
-  from { opacity: .45; translate: var(--entry-direction, -1.25rem) .5rem; }
-  to { opacity: 1; translate: 0 0; }
+  from { opacity: .25; translate: var(--entry-direction, -2.25rem) .85rem; scale: .96; }
+  to { opacity: 1; translate: 0 0; scale: 1; }
 }
 @keyframes ambient-scene {
   0%, 100% { translate: 0 0; }
-  50% { translate: 0 -.4rem; }
+  50% { translate: 0 -.55rem; }
 }
 @keyframes motion-confirm {
   0% { scale: .5; }
   60% { scale: 1.18; }
   100% { scale: 1; }
 }
-.showcase:nth-child(even) { --entry-direction: 1.25rem; }
+.showcase:nth-child(even) { --entry-direction: 2.25rem; }
 @media (prefers-reduced-motion: no-preference) {
-  .motion-reveal .scene { animation: motion-scene .85s cubic-bezier(.16,1,.3,1) both, ambient-scene 5s .85s ease-in-out infinite; }
-  .motion-reveal .showcase-copy > * { animation: motion-copy .7s cubic-bezier(.16,1,.3,1) both; }
-  .motion-reveal .showcase-copy > :nth-child(2) { animation-delay: .08s; }
-  .motion-reveal .showcase-copy > :nth-child(3) { animation-delay: .16s; }
-  .motion-reveal .showcase-copy > :nth-child(4) { animation-delay: .24s; }
-  .motion-reveal .showcase-copy > :nth-child(5) { animation-delay: .32s; }
+  .motion-reveal .scene { animation: motion-scene 1.05s cubic-bezier(.22,1,.36,1) both, ambient-scene 5s 1.05s ease-in-out infinite; }
+  .motion-reveal .showcase-copy > * { animation: motion-copy .85s cubic-bezier(.22,1,.36,1) both; }
+  .motion-reveal .showcase-copy > :nth-child(2) { animation-delay: .1s; }
+  .motion-reveal .showcase-copy > :nth-child(3) { animation-delay: .22s; }
+  .motion-reveal .showcase-copy > :nth-child(4) { animation-delay: .34s; }
+  .motion-reveal .showcase-copy > :nth-child(5) { animation-delay: .46s; }
   .motion-reveal .feature-facts li { animation: motion-confirm .45s .4s ease-out both; }
   .motion-reveal .feature-facts li:nth-child(2) { animation-delay: .5s; }
   .motion-reveal .feature-facts li:nth-child(3) { animation-delay: .6s; }
@@ -256,6 +256,8 @@ h3 { margin: .5rem 0 .65rem; font-size: clamp(1.55rem, 2.15vw, 2.1rem); line-hei
   .showcase { gap: 4%; }
 }
 @media (max-width: 700px) {
+  .showcase { --copy-entry-distance: 1.35rem; --entry-direction: -1.4rem; }
+  .showcase:nth-child(even) { --entry-direction: 1.4rem; }
   :root { --anchor-offset: 6rem; }
   .top { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: .35rem; width: 92%; top: .5rem; margin-top: .5rem; padding: .65rem; border-radius: 1.3rem; }
   .top .brand { grid-column: 1; grid-row: 1; font-size: 1.25rem; }
@@ -357,9 +359,9 @@ h3 { margin: .5rem 0 .65rem; font-size: clamp(1.55rem, 2.15vw, 2.1rem); line-hei
   42%, 100% { opacity: 0; translate: 0 0; }
 }
 @keyframes scan-result-loop {
-  0%, 40% { opacity: 0; translate: 0 .35rem; }
-  50%, 90% { opacity: 1; translate: 0 0; }
-  100% { opacity: 0; translate: 0 .35rem; }
+  0%, 40% { opacity: 0; translate: 0 .65rem; scale: .97; }
+  50%, 90% { opacity: 1; translate: 0 0; scale: 1; }
+  100% { opacity: 0; translate: 0 .65rem; scale: .97; }
 }
 @keyframes saved-recipe-loop {
   0%, 100% { transform: translateY(0) scale(1); }
