@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f2">
+  <meta name="description" content="Convierte lo que tienes en casa en un menú semanal. Explora NutriCalendar y conoce el adelanto de Pro con InBody.">
+  <title>NutriCalendar · Cocina con lo que tienes</title>
+  <script src="tema.js"></script>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="animaciones.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="wrap top">
+    <a class="brand" href="#inicio" aria-label="NutriCalendar, inicio"><span class="logo" aria-hidden="true"></span>Nutri<span>Calendar</span></a>
+    <nav aria-label="Principal"><a href="#escaner">Escanear productos</a><a href="#recetario">Guardar recetas</a><a href="#ejemplo">Planificar comidas</a><a href="#inbody">InBody Pro</a></nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Activar modo oscuro" aria-pressed="false" title="Activar modo oscuro"><span class="theme-thumb" aria-hidden="true"><span class="theme-sun">☀</span><span class="theme-moon">☾</span></span></button>
+    <details class="mobile-nav">
+      <summary aria-label="Menú de navegación"><span class="menu-label">Menú</span><span class="menu-lines" aria-hidden="true"></span></summary>
+      <nav aria-label="Navegación móvil"><a href="#escaner">Escanear productos</a><a href="#recetario">Guardar recetas</a><a href="#ejemplo">Planificar comidas</a><a href="#inbody">InBody Pro</a><a class="menu-plans" href="#planes">Ver planes</a></nav>
+    </details>
+    <a class="button compact" href="#planes">Ver planes</a>
+  </header>
+  <main id="contenido">
+    <section class="wrap hero" aria-labelledby="titular">
+      <div>
+        <p class="eyebrow"><span></span> Tu planificador de comidas</p>
+        <h1 id="titular">Abre la nevera.<br><em>Ya tienes menú.</em></h1>
+        <p class="lead">Ese aguacate está en su punto. Ayer sobró quinoa. Con NutriCalendar puedes darles un lugar en tu semana antes de volver al súper.</p>
+        <div class="actions"><a class="button" href="#planes">Elegir mi plan</a><a class="secondary" href="#ejemplo">Descubrir la app</a></div>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/portada.jpg" alt="Vista ilustrativa de NutriCalendar con un bowl de quinoa en el menú, junto a los ingredientes del plato." width="1402" height="1122" fetchpriority="high">
+      </figure>
+    </section>
+
+    <div class="wrap feature-pair" id="funciones">
+      <section class="showcase" id="escaner" aria-labelledby="scan-title">
+        <div class="scene">
+          <img src="assets/escaner-horizontal.jpg" width="1086" height="724" loading="lazy" alt="Vista ilustrativa de un móvil escaneando el código de barras de una caja de avena en el supermercado.">
+          <div class="motion-card scan-status" aria-hidden="true"><span class="feature-icon"></span><span><small>Escaneando el código</small><strong>Buscando el producto…</strong></span></div><div class="scan-frame" aria-hidden="true"><span></span></div><div class="motion-card scan-result" aria-hidden="true"><span class="feature-icon scan-icon"></span><span><small>Producto identificado</small><strong>Avena en hojuelas</strong></span><span class="success-check">✓</span></div>
+        </div>
+        <div class="showcase-copy">
+          <p class="eyebrow"><span></span> Escanear productos</p><h2 id="scan-title">Conoce lo que <em>llevas a casa.</em></h2>
+          <p>Apunta al código de barras y consulta la información nutricional disponible. Decide qué llevar a casa mientras haces la compra.</p><ul class="feature-facts" aria-label="Información nutricional disponible"><li>Calorías</li><li>Proteína</li><li>Fibra</li></ul><a class="feature-link" href="#planes">Quiero conocer mis productos</a>
+        </div>
+      </section>
+      <section class="showcase" id="recetario" aria-labelledby="recipe-title">
+        <div class="scene">
+          <img src="assets/recetario-horizontal.jpg" width="1086" height="724" loading="lazy" alt="Vista ilustrativa de un recetario guardado en el móvil junto a un plato de tortitas de verduras.">
+          <div class="motion-card saved-recipe" aria-hidden="true"><span class="save-heart">♥</span><span><small>En tu recetario</small><strong>Tortitas de calabacín</strong></span><span class="success-check">✓</span></div>
+        </div>
+        <div class="showcase-copy">
+          <p class="eyebrow"><span></span> Guardar recetas</p><h2 id="recipe-title">¿Te quedó rico? <em>Guárdalo.</em></h2>
+          <p>Vuelve a ese plato que te quedó increíble. Guarda la receta y ten a mano lo que necesitas para repetirla.</p><ul class="feature-facts" aria-label="Contenido del recetario"><li>Fotos</li><li>Ingredientes</li><li>Preparación</li></ul><a class="feature-link" href="#planes">Quiero mi recetario</a>
+        </div>
+      </section>
+      <section class="showcase planning-panel" id="ejemplo" aria-labelledby="demo-title">
+<div class="scene planning-scene">      <img class="planning-photo" src="assets/planificar-semana.jpg" width="768" height="512" loading="lazy" alt="Una persona elige un día en el calendario del móvil junto a tres almuerzos preparados."><div class="motion-card week-preview" aria-hidden="true"><span><small>Tu calendario</small><strong>La semana, organizada.</strong></span><div class="week-days"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span></div></div></div>
+      <div class="showcase-copy">
+        <p class="eyebrow"><span></span> Planificación semanal</p>
+        <h2 id="demo-title">Una olla de quinoa.<br><em>Tres almuerzos distintos.</em></h2>
+        <p>Un bowl el lunes, tortitas el martes y pimientos rellenos el miércoles. Dale variedad a tu semana y aprovecha lo que ya cocinaste.</p>
+<a class="feature-link" href="#planes">Organizar mis comidas</a>
+      </div>
+    </section>
+
+    <section class="showcase inbody-panel" id="inbody" aria-labelledby="inbody-title">
+<div class="showcase-copy">
+          <p class="eyebrow"><span></span> NutriCalendar Pro</p>
+          <h2 id="inbody-title">Tu perfil InBody,<br><em>junto a tu menú.</em></h2>
+          <p>Consulta tus resultados de músculo, grasa y agua corporal al planificar tus comidas con tu nutricionista.</p>
+          <a class="feature-link" href="#planes">Comparar Gratis y Pro</a>
+        </div>
+<div class="scene body-scene">          <img class="inbody-photo" src="assets/consulta-corporal.jpg" width="768" height="512" loading="lazy" alt="En consulta, una mujer utiliza un equipo de bioimpedancia con electrodos en manos y pies junto a una profesional."><div class="motion-card body-preview" aria-hidden="true"><small>Tu composición corporal</small><div class="body-meter"><span>Músculo</span><i></i></div><div class="body-meter"><span>Grasa</span><i></i></div><div class="body-meter"><span>Agua</span><i></i></div></div></div>
+    </section>
+    </div>
+
+    <section class="wrap access" id="planes" aria-labelledby="access-title">
+      <div class="intro" id="acceso"><h2 id="access-title">Elige <em>tu plan.</em></h2></div>
+      <div class="offers">
+        <article class="offer personal">
+          <h3>Plan Gratis</h3><p class="free-price">USD 0</p>
+          <ul class="plan-features">
+            <li>Calendario semanal de comidas</li>
+            <li>Recetario personal</li>
+            <li>Escáner de productos</li>
+          </ul>
+          <a class="button outline" href="mailto:dalexis203@gmail.com?subject=Solicitud%20del%20plan%20Gratis%20de%20NutriCalendar&amp;body=Hola%2C%20quiero%20empezar%20con%20el%20plan%20Gratis.%20%C2%BFC%C3%B3mo%20obtengo%20la%20app%3F">Solicitar el plan Gratis</a>
+        </article>
+        <article class="offer plan-pro">
+          <div class="plan-heading"><h3>NutriCalendar Pro</h3></div>
+          <p class="pro-benefits">Todo lo de Gratis, más tu <strong>perfil InBody</strong> y <strong>recetas con IA</strong> para aprovechar lo que tienes en casa.</p>
+          <fieldset class="billing-selector">
+            <legend class="sr">Periodo de pago de NutriCalendar Pro</legend>
+            <input class="sr" type="radio" name="periodo" value="mensual" id="pro-mensual">
+            <label for="pro-mensual">Mensual</label>
+            <input class="sr" type="radio" name="periodo" value="anual" id="pro-anual" checked>
+            <label for="pro-anual">Anual <span>−25 %</span></label>
+          </fieldset>
+          <div class="price-content" aria-live="polite" aria-atomic="true">
+            <p class="selected-price"><small>USD</small> <span id="pro-amount">45,00</span><small id="pro-period">/ año</small></p>
+            <p id="pro-equivalent">Equivale a USD 3,75 al mes</p>
+            <p class="plan-savings"><strong id="pro-saving">Ahorras USD 15 al año.</strong><span id="pro-billing">USD 45 en un pago, frente a USD 60 en doce mensualidades.</span></p>
+          </div>
+          <a id="request-pro" class="button lime" href="mailto:dalexis203@gmail.com?subject=Solicitud%20de%20NutriCalendar%20Pro%20anual&amp;body=Hola%2C%20quiero%20solicitar%20NutriCalendar%20Pro%20anual%20por%20USD%2045%2C00%20al%20a%C3%B1o.">Solicitar Pro anual</a>
+        </article>
+      </div>
+      <aside class="center-offer" id="centros" aria-labelledby="centros-title">
+        <h3 id="centros-title">¿Tienes un gimnasio o consultorio?</h3>
+        <a class="secondary" href="mailto:dalexis203@gmail.com?subject=Piloto%20NutriCalendar%20Pro%20para%20mi%20centro&amp;body=Hola%2C%20me%20interesa%20conversar%20sobre%20un%20piloto%20de%20NutriCalendar%20Pro%20para%20mi%20centro.">Consultar por un piloto</a>
+      </aside>
+      <button id="motion-toggle" class="motion-toggle" type="button" aria-pressed="false">Pausar animaciones</button>
+    </section>
+  </main>
+</body>
+</html>
